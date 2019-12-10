@@ -8,7 +8,7 @@ Potrebno je instalirati sve unutar **localmachine** (dvoklikom na sertifikate):
 
 ### Optional bonus step
 
-Pretpostavka je da windows useri koji pokreću servise (Primary Service i Secondary Service) imaju pristup LOCAL_MACHINE\My folderu, međutim ako to nije slučaj potrebno je uraditi sledeće (koristeći [winhttpcertcfg](https://docs.microsoft.com/en-us/windows/win32/winhttp/winhttpcertcfg-exe--a-certificate-configuration-tool?redirectedfrom=MSDN) alat):
+Pretpostavka je da windows korisnik/ci koji pokreću servise (Primary Service i Secondary Service) imaju pristup LOCAL_MACHINE\My folderu, međutim ako to nije slučaj potrebno je uraditi sledeće (koristeći [winhttpcertcfg](https://docs.microsoft.com/en-us/windows/win32/winhttp/winhttpcertcfg-exe--a-certificate-configuration-tool?redirectedfrom=MSDN) alat):
 ```cmd
  winhttpcertcfg -g -c LOCAL_MACHINE\My -s replicatorservice -a my_username
 ```
