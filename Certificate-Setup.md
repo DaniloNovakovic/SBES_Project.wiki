@@ -1,4 +1,4 @@
-Unutar Common/Certificates se nalaze sertifikati koji se koriste u projektu.
+Unutar `Common/Certificates` se nalaze sertifikati koji se koriste u projektu.
 
 `.cer` predstavlja javni sertifikat, a `.pfx` privatni deo. U svrhu testiranja je password za svaki "ftn"
 
