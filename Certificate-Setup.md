@@ -5,7 +5,10 @@ Unutar `Common/Certificates` se nalaze sertifikati koji se koriste u projektu.
 Potrebno je instalirati sve unutar `localmachine` (dvoklikom na sertifikate):
 1. ReplicatorCA se instalira unutar  `Trusted Root Certification Authorities` foldera
 1. `.cer` sertifikati se instaliraju unutar `TrustedPeople` a `.pfx` unutar `Personal`. (instalirati svaki)
-1. (opciono) Pretpostavka je da windows useri koji pokreću servise (Primary Service i Secondary Service) imaju pristup LOCAL_MACHINE\My folderu, međutim ako to nije slučaj potrebno je uraditi sledeće (koristeći [winhttpcertcfg](https://docs.microsoft.com/en-us/windows/win32/winhttp/winhttpcertcfg-exe--a-certificate-configuration-tool?redirectedfrom=MSDN) alat):
+
+## OPCIONO
+
+Pretpostavka je da windows useri koji pokreću servise (Primary Service i Secondary Service) imaju pristup LOCAL_MACHINE\My folderu, međutim ako to nije slučaj potrebno je uraditi sledeće (koristeći [winhttpcertcfg](https://docs.microsoft.com/en-us/windows/win32/winhttp/winhttpcertcfg-exe--a-certificate-configuration-tool?redirectedfrom=MSDN) alat):
 ```cmd
  winhttpcertcfg -g -c LOCAL_MACHINE\My -s replicatorservice -a my_username
 ```
